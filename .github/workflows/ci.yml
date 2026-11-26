@@ -38,4 +38,4 @@ jobs:
       - name: Upload artifact to S3
         run: |
           aws s3 cp build-${{ github.run_number }}.zip s3://ci-artifacts-jessica-2026/artifacts/
-          aws s3 cp report.xml s3://YOUR-BUCKET-NAME/reports/report-${{ github.run_number }}.xml
+          aws s3 cp report.xml s3://ci-artifacts-jessica-2026/reports/report-${{ github.run_number }}.xml
